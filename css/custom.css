@@ -1,0 +1,129 @@
+:root,
+[data-bs-theme=dark] {
+--bs-dark-rgb: 0, 40, 80;
+}
+
+/* 連結Google雲端字體  提供用戶們一致體驗 UX */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100&display=swap');
+
+
+
+/* 利用根元素作為標籤選取器 用來改變 整體頁面文字大小 */
+html {font-size: 20px;}
+
+/* 統一指定 網頁背景色 作用範圍全網頁 */
+body {font-family: "微軟正黑體", "Noto Sans TC", sans-serif;background: #f0e4af;}
+
+/* 個別指定 網頁背景色 作用範圍單一頁面 */
+    /* 這裡用 嚇死人的紅色 */
+/* .bg-color-red {background: #ff0000;} */
+
+
+
+/* 標題一級 的文字大小 */
+h1 {font-size: 2rem;}
+
+/* 標題二級 的文字設定   選取器是標籤 會影響整體 */
+h2 {font-size: 1.8rem;font-weight: 800;color: rgb(39, 102, 229);}
+
+/* 選取器是類別 會影響個別  需要手動套用 */
+.h2-custom-pink {font-size: 3rem;font-weight: 800;color: rgb(255, 0, 195);}
+
+
+.text-pink {color: rgb(255, 0, 195);}
+
+
+/* /* 故意 駝峰式命名 與其他CSS衝突   */
+/* 主要是要 自己看見 容易認得認出   */
+/* 這是自己弄的 自訂自設的 */ */
+.iconsTitle {
+    font-size: 2rem !important;
+    color: rgb(39, 102, 229);
+    vertical-align: text-bottom;
+}
+
+
+/* 老師用字習慣 平常用h2 h4 h6  遇特殊需要 才安插h3 h5  用h2 h4 h6就是保留 有空間縫隙 可安插變局  有彈性 */
+.h4-FontSize {font-size: 1.1rem;font-weight: 900;}
+
+/* 項目清單符號 */
+.list-symbol {list-style-type: circle;}
+
+
+/* SOS 落掉長串 還沒補打字  請重看手機拍的上課照片 SOS */
+
+/* SOS 落掉長串 還沒補打字  請重看手機拍的上課照片 SOS */
+
+/* SOS 落掉長串 還沒補打字  請重看手機拍的上課照片 SOS */
+
+
+
+/* 單獨針對 項目清單/編號清單 的符號色彩 優化前 */
+/* 暫略 請重看手機拍的上課照片 */
+
+/* 單獨針對 項目清單/編號清單 的符號色彩 優化後方式 之1 */
+/* 暫略 請重看手機拍的上課照片 */
+
+/* 單獨針對 項目清單/編號清單 的符號色彩 優化後方式 之2 */
+
+/* 備註  #198754  是1種綠色 */
+li::marker {color: #198754}
+/* 備註  請把要用的顏色  複製放到  最下面 */
+
+/* 藍色系 */
+li::marker {color: #003366}
+li::marker {color: #0066CC}
+li::marker {color: #0099CC}
+li::marker {color: #3333FF}
+li::marker {color: #6666FF}
+
+/* 綠色系 */
+li::marker {color: #99CC00}
+li::marker {color: #66CC33}
+li::marker {color: #33CC66}
+li::marker {color: #00CC99}
+
+/* 紅橘色系 */
+li::marker {color: #FF0000}
+li::marker {color: #CC0000}
+li::marker {color: #FF6600}
+li::marker {color: #FF9900}
+
+/* 灰階 */
+li::marker {color: #000000}
+li::marker {color: #333333}
+li::marker {color: #666666}
+li::marker {color: #999999}
+li::marker {color: #CCCCCC}
+li::marker {color: #FFFFFF}
+
+/* 備註  請把要用的顏色  複製放到  最下面 */
+li::marker {color: #FF6600}
+
+/* 保留card類別, 新增樣式拿掉邊框 */
+.card-no-border {
+    border: none;
+    background: none;
+}
+/* --- 傳香灶腳 自訂職人咖啡色導航欄 --- */
+.bg-wood {
+    background-color: #5D4037 !important; /* 深咖啡色 */
+}
+
+/* 讓標題字體顏色更柔和 */
+.navbar-brand {
+    color: #F5F5DC !important;
+    font-weight: bold;
+}
+/* --- 調整標題圖示的大小與對齊 --- */
+.material-icons {
+    font-size: 56px !important;    /* 這裡數值越大，圖示就越大 */
+    vertical-align: middle;        /* 確保圖示跟文字中心對齊 */
+    line-height: 1;                /* 避免圖示把標題行高撐開 */
+}
+
+
+
+/* 結束 */
+
+
